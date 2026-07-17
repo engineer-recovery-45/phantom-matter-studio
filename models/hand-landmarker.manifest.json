@@ -1,0 +1,10 @@
+{
+  "id": "mediapipe-hand-landmarker-float16-v1",
+  "url": "hand-landmarker.task",
+  "bytes": 7819105,
+  "sha256": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+  "license": {
+    "name": "Apache-2.0",
+    "url": "https://github.com/google-ai-edge/mediapipe/blob/master/LICENSE"
+  }
+}
