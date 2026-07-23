@@ -4091,7 +4091,7 @@
 
   // src/worker/hand-landmarker.worker.ts
   var createBackend = async (modelUrl, delegate, maxHands) => {
-    const wasmBase = new URL(`${"/phantom-matter-studio/"}mediapipe-wasm`, self.location.origin).href.replace(/\/$/, "");
+    const wasmBase = new URL(`${"/entertainingweb/"}mediapipe-wasm`, self.location.origin).href.replace(/\/$/, "");
     const fileset = await Uo.forVisionTasks(wasmBase);
     const canvas = new OffscreenCanvas(1, 1);
     const landmarker = await _c.createFromOptions(fileset, {
